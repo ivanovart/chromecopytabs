@@ -1,0 +1,41 @@
+Short description:
+Copy the URL of your current tab or all selected tabs to clipboard with a single keyboard shortcut.
+
+Detailed description:
+Copy Tabs URLs lets you quickly copy tab URLs to your clipboard with a keyboard shortcut.
+
+HOW IT WORKS
+• Press the shortcut on any tab to copy its URL
+• Select multiple tabs (Cmd+Click or Shift+Click) then press the shortcut to copy all their URLs, one per line
+
+SETUP
+After installing, you need to assign a keyboard shortcut:
+1. Go to chrome://extensions/shortcuts
+2. Find "Copy Tabs URLs"
+3. Click the pencil icon and press your desired shortcut (e.g. Cmd+Shift+C)
+4. Set scope to "In Chrome"
+
+FEATURES
+• One keyboard shortcut — no popups, no menus, no clutter
+• Copies single or multiple selected tab URLs
+• URLs are separated by newlines for easy pasting
+
+PRIVACY
+• No data collection
+• No analytics
+• No network requests
+• Fully open source
+
+Single purpose description:
+Copy the URLs of currently active or selected tabs to the clipboard via a keyboard shortcut.
+
+Permission justifications:
+
+tabs:
+Required to read the URLs of all highlighted (selected) tabs in the current window when the user triggers the copy shortcut.
+
+offscreen:
+Required to create an offscreen document for writing tab URLs to the clipboard without triggering browser permission prompts on the active page.
+
+clipboardWrite:
+Required to write the copied tab URLs to the user's clipboard from the offscreen document when the keyboard shortcut is pressed.
